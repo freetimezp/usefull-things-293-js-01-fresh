@@ -33,11 +33,12 @@ tl.from(".home__title", { y: 40, opacity: 0, duration: 1 })
     .to(".home__button", { y: 0, opacity: 1, duration: 0.6 }, "-=0.5")
     .to(".home__liquid", { y: 0, opacity: 1, duration: 1 }, "-=0.3")
     .from(".home__juice-animate", { y: -400, opacity: 0, duration: 1 }, "-=0.6")
-    .from(
+    .to(
         ".home__apple1, .home__apple2",
         {
-            y: -200,
-            opacity: 0,
+            y: 0,
+            opacity: 1,
+            scale: 1,
             stagger: 0.2,
             duration: 0.8,
         },
