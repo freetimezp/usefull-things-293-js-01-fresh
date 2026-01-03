@@ -2,15 +2,83 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet" />
+
         <link rel="stylesheet" href="./assets/css/style.css" />
-        <title>Project</title>
+
+        <title>Onepage - 01 - Fresh</title>
     </head>
-
     <body>
-        start
+        <header class="header" id="header">
+            <nav class="nav container">
+                <a href="#" class="nav__logo"> Juice<span>ables</span> </a>
 
-        <script src="./assets/js/main.js"></script>
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="#" class="nav__link active-link">Home</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__link">About</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__link">Services</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__link">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+
+        <main class="main">
+            <section class="home">
+                <div class="home__shape-small"></div>
+                <div class="home__shape-big"></div>
+                <img src="./assets/images/shape-bg.png" alt="shape" class="home__shape-bg" />
+
+                <div class="home__container container">
+                    <div class="home__data" data-text="Get Fresh Juiceables Everyday">
+                        <h1 class="home__title">
+                            Get Fresh
+                            <span>Juiceables</span>
+                            Everyday
+                        </h1>
+                        <p class="home__description">
+                            Starting at $360 per month, get <br />
+                            those benefits and more.
+                        </p>
+                        <a href="#" class="home__button"> Details </a>
+                    </div>
+
+                    <div class="home__images">
+                        <img src="./assets/images/liquid-fruit.png" alt="home" class="home__liquid" />
+
+                        <div class="home__juice-animate">
+                            <img src="assets/images/juice.png" class="home__juice" />
+                        </div>
+
+                        <img src="./assets/images/apple1.png" class="home__apple1" data-depth="0.6" />
+                        <img src="./assets/images/apple2.png" class="home__apple2" data-depth="0.4" />
+
+                        <div>
+                            <img src="./assets/images/leaf.png" alt="leaf" class="home__leaf" />
+                            <img src="./assets/images/leaf.png" alt="leaf" class="home__leaf" />
+                            <img src="./assets/images/leaf.png" alt="leaf" class="home__leaf" />
+                            <img src="./assets/images/leaf.png" alt="leaf" class="home__leaf" />
+                            <img src="./assets/images/leaf.png" alt="leaf" class="home__leaf" />
+                            <img src="./assets/images/leaf.png" alt="leaf" class="home__leaf" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.3/gsap.min.js"></script>
+
+        <script type="module" src="./assets/js/main.js"></script>
     </body>
 </html>
